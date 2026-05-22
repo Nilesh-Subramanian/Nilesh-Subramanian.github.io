@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "sunrise" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "mint" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Nilesh Subramanian"
 title_separator          : "-"
 name                     : &name "Nilesh Subramanian"
@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Nilesh Subramanian"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "PhD Scholar at CSE dept., IIT Madras"
+  location         : "Chennai, India"
+  employer         : "IIT Madras"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "Nilesh.sept14@gmail.com" 
 
   # Academic websites
   academia         : # URL
